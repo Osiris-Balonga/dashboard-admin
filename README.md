@@ -7,8 +7,8 @@ Cett interface de gestion immobilière affiche une sidebar, un header, des carte
 
 ## Demo
 
-- GitHub Pages : https://<username>.github.io/<repo>/
-- Repository : https://github.com/<username>/<repo>
+- GitHub Pages : https://osiris-balonga.github.io/dashboard-admin/
+- Repository : https://github.com/Osiris-Balonga/dashboard-admin
 
 ## Objectif
 
