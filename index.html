@@ -1,0 +1,968 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Somba Ndako | Tableau de bord</title>
+    <meta
+      name="description"
+      content="Tableau de bord d'administration Somba Ndako | annonces, demandes et performance de la plateforme immobilière au Congo."
+    />
+    <meta name="theme-color" content="#7cff5b" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="../housing-landing-page/images/somba-ndako-logo.svg"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+    <div class="scrim" id="scrim"></div>
+
+    <div class="shell">
+      <!-- ============ SIDEBAR ============ -->
+      <aside class="sidebar" id="sidebar" aria-label="Barre latérale">
+        <div class="brand">
+          <img
+            src="../housing-landing-page/images/somba-ndako-logo.svg"
+            alt="Somba Ndako"
+          />
+          <div>
+            <div class="name">Somba Ndako</div>
+            <div class="sub">Admin</div>
+          </div>
+          <button
+            class="sidebar-close"
+            id="sidebarClose"
+            aria-label="Fermer le menu"
+          >
+            <svg class="icon" viewBox="0 0 24 24">
+              <path d="M18 6 6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <nav class="menu" aria-label="Navigation principale">
+          <div class="nav-label">Général</div>
+          <a class="nav-item" href="#" aria-current="page">
+            <svg class="icon" viewBox="0 0 24 24">
+              <path d="M3 10.5 12 3l9 7.5" />
+              <path d="M5 9.5V21h14V9.5" />
+              <path d="M9 21v-6h6v6" />
+            </svg>
+            <span>Tableau de bord</span>
+          </a>
+          <a class="nav-item" href="#">
+            <svg class="icon" viewBox="0 0 24 24">
+              <rect x="3" y="4" width="18" height="16" rx="2" />
+              <path d="M3 9h18" />
+              <path d="M8 4v5" />
+            </svg>
+            <span>Annonces</span>
+            <span class="count">482</span>
+          </a>
+          <a class="nav-item" href="#">
+            <svg class="icon" viewBox="0 0 24 24">
+              <path
+                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"
+              />
+            </svg>
+            <span>Messages</span>
+            <span class="count">12</span>
+          </a>
+
+          <div class="nav-label">Gestion</div>
+          <a class="nav-item" href="#">
+            <svg class="icon" viewBox="0 0 24 24">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+            <span>Locataires &amp; acheteurs</span>
+          </a>
+          <a class="nav-item" href="#">
+            <svg class="icon" viewBox="0 0 24 24">
+              <rect x="2" y="5" width="20" height="14" rx="2" />
+              <path d="M2 10h20" />
+            </svg>
+            <span>Paiements</span>
+          </a>
+          <a class="nav-item" href="#">
+            <svg class="icon" viewBox="0 0 24 24">
+              <path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11Z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+            <span>Vérifications</span>
+            <span class="count">6</span>
+          </a>
+
+          <div class="nav-label">Système</div>
+          <a class="nav-item" href="#">
+            <svg class="icon" viewBox="0 0 24 24">
+              <path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z" />
+              <path d="M12 8v4l3 2" />
+            </svg>
+            <span>Rapports</span>
+          </a>
+          <a class="nav-item" href="#">
+            <svg class="icon" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="3" />
+              <path
+                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"
+              />
+            </svg>
+            <span>Paramètres</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-foot">
+          <div class="user-card">
+            <img
+              class="avatar"
+              src="../housing-landing-page/images/avatar-user-small.jpg"
+              alt="Emmanuel B."
+            />
+            <div>
+              <div class="who">Emmanuel B.</div>
+              <div class="role">Administrateur</div>
+            </div>
+            <button class="gear" aria-label="Paramètres du compte">
+              <svg class="icon" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="3" />
+                <path
+                  d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- ============ MAIN ============ -->
+      <main class="main" id="main-content">
+        <div class="topbar">
+          <button
+            class="btn menu-toggle"
+            id="menuToggle"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+            aria-controls="sidebar"
+          >
+            <svg class="icon" viewBox="0 0 24 24">
+              <path d="M3 6h18M3 12h18M3 18h18" />
+            </svg>
+          </button>
+          <div class="titleblock">
+            <div class="crumb">
+              Somba Ndako / Admin / <b>Tableau de bord</b>
+            </div>
+            <h1>Tableau de bord</h1>
+            <p>
+              Vue d'ensemble des annonces, des demandes et de la performance de
+              la plateforme.
+            </p>
+          </div>
+          <div class="actions">
+            <div class="glass-field search">
+              <svg class="icon" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" />
+              </svg>
+              <input
+                type="search"
+                placeholder="Rechercher une annonce, un quartier…"
+                aria-label="Rechercher"
+              />
+            </div>
+            <button class="icon-btn" aria-label="Notifications, 3 non lues">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9" />
+                <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+              </svg>
+              <span class="dot"></span>
+            </button>
+            <button class="btn">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <path d="M7 10l5 5 5-5" />
+                <path d="M12 15V3" />
+              </svg>
+              Exporter
+            </button>
+            <button class="btn primary">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+              Ajouter une annonce
+            </button>
+          </div>
+        </div>
+
+        <!-- ============ HERO ROW ============ -->
+        <div class="hero-row">
+          <section class="card hero-summary" aria-labelledby="hero-summary-h">
+            <div class="card-head">
+              <div>
+                <div class="eyebrow">Résumé du mois</div>
+                <div class="card-h" id="hero-summary-h">
+                  Performance globale
+                </div>
+              </div>
+              <span class="pill good">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M23 6l-9.5 9.5-5-5L1 18" />
+                  <path d="M17 6h6v6" />
+                </svg>
+                En hausse
+              </span>
+            </div>
+
+            <div class="big-stat">
+              <div class="eyebrow" style="margin-bottom: 4px">
+                Revenu généré
+              </div>
+              <div class="val">18 420 000<span class="cur">FCFA</span></div>
+              <div class="delta up">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M23 6l-9.5 9.5-5-5L1 18" />
+                  <path d="M17 6h6v6" />
+                </svg>
+                +14,2 % vs mois dernier
+              </div>
+            </div>
+
+            <div class="mini-stats">
+              <div class="mini-stat">
+                <div class="lbl">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8Z" />
+                    <circle cx="12" cy="12" r="3" /></svg
+                  >Visites
+                </div>
+                <div class="val">9 830</div>
+              </div>
+              <div class="mini-stat">
+                <div class="lbl">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <path
+                      d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"
+                    /></svg
+                  >Contacts
+                </div>
+                <div class="val">1 204</div>
+              </div>
+              <div class="mini-stat">
+                <div class="lbl">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M9 11 12 14l7-7" />
+                    <path
+                      d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"
+                    /></svg
+                  >Réservations
+                </div>
+                <div class="val">356</div>
+              </div>
+            </div>
+          </section>
+
+          <section class="visual-panel" aria-label="Aperçu Somba Ndako">
+            <div class="tags">
+              <span class="visual-tag"
+                ><svg class="icon" viewBox="0 0 24 24">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" /></svg
+                >Brazzaville</span
+              >
+              <span class="visual-tag"
+                ><svg class="icon" viewBox="0 0 24 24">
+                  <path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11Z" />
+                  <path d="m9 12 2 2 4-4" /></svg
+                >Plateforme vérifiée</span
+              >
+            </div>
+            <div class="content">
+              <div class="tagline">
+                Trouver un logement au Congo, en toute confiance.
+              </div>
+              <a class="cta" href="#">
+                Explorer la carte des annonces
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+          </section>
+        </div>
+
+        <!-- ============ KPI GRID ============ -->
+        <section aria-label="Indicateurs clés">
+          <div class="kpi-grid">
+            <div class="card kpi-card">
+              <div class="ic">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <rect x="3" y="4" width="18" height="16" rx="2" />
+                  <path d="M3 9h18" />
+                  <path d="M8 4v5" />
+                </svg>
+              </div>
+              <div class="lbl">Annonces actives</div>
+              <div class="val">482</div>
+              <div class="delta up">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M18 15l-6-6-6 6" /></svg
+                >+18 cette semaine
+              </div>
+            </div>
+            <div class="card kpi-card">
+              <div class="ic">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path
+                    d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+                  />
+                </svg>
+              </div>
+              <div class="lbl">Nouvelles demandes</div>
+              <div class="val">1 204</div>
+              <div class="delta up">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M18 15l-6-6-6 6" /></svg
+                >+9,2 %
+              </div>
+            </div>
+            <div class="card kpi-card">
+              <div class="ic">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M3 10.5 12 3l9 7.5" />
+                  <path d="M5 9.5V21h14V9.5" />
+                  <path d="M9 21v-6h6v6" />
+                </svg>
+              </div>
+              <div class="lbl">Taux d'occupation</div>
+              <div class="val">76 %</div>
+              <div class="delta up">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M18 15l-6-6-6 6" /></svg
+                >+4 pts
+              </div>
+            </div>
+            <div class="card kpi-card">
+              <div class="ic">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11Z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
+              <div class="lbl">Comptes vérifiés</div>
+              <div class="val">3 150</div>
+              <div class="delta up">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <path d="M18 15l-6-6-6 6" /></svg
+                >96 % du total
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ CONTENT ROW: chart + status ============ -->
+        <div class="content-row">
+          <section class="card" aria-labelledby="chart-h">
+            <div class="card-head">
+              <div>
+                <div class="eyebrow">Demandes de logement</div>
+                <div class="card-h" id="chart-h">12 derniers mois</div>
+              </div>
+              <div class="legend">
+                <span><span class="dot green"></span>Demandes</span>
+                <span><span class="dot amber"></span>Réservations</span>
+              </div>
+            </div>
+
+            <div
+              class="bars"
+              role="img"
+              aria-label="Graphique des demandes et réservations mensuelles, tendance croissante sur l'année"
+            >
+              <div class="bar-col">
+                <div class="bar a" style="height: 34%"></div>
+                <div class="bar b" style="height: 18%"></div>
+              </div>
+              <div class="bar-col">
+                <div class="bar a" style="height: 42%"></div>
+                <div class="bar b" style="height: 22%"></div>
+              </div>
+              <div class="bar-col">
+                <div class="bar a" style="height: 38%"></div>
+                <div class="bar b" style="height: 20%"></div>
+              </div>
+              <div class="bar-col">
+                <div class="bar a" style="height: 52%"></div>
+                <div class="bar b" style="height: 28%"></div>
+              </div>
+              <div class="bar-col">
+                <div class="bar a" style="height: 48%"></div>
+                <div class="bar b" style="height: 26%"></div>
+              </div>
+              <div class="bar-col">
+                <div class="bar a" style="height: 60%"></div>
+                <div class="bar b" style="height: 34%"></div>
+              </div>
+              <div class="bar-col">
+                <div class="bar a" style="height: 56%"></div>
+                <div class="bar b" style="height: 32%"></div>
+              </div>
+              <div class="bar-col">
+                <div class="bar a" style="height: 68%"></div>
+                <div class="bar b" style="height: 38%"></div>
+              </div>
+              <div class="bar-col">
+                <div class="bar a" style="height: 74%"></div>
+                <div class="bar b" style="height: 44%"></div>
+              </div>
+              <div class="bar-col">
+                <div class="bar a" style="height: 82%"></div>
+                <div class="bar b" style="height: 50%"></div>
+              </div>
+              <div class="bar-col">
+                <div class="bar a" style="height: 90%"></div>
+                <div class="bar b" style="height: 56%"></div>
+              </div>
+              <div class="bar-col">
+                <div class="bar a" style="height: 100%"></div>
+                <div class="bar b" style="height: 62%"></div>
+              </div>
+            </div>
+            <div class="axis">
+              <span>Jan</span><span>Fév</span><span>Mar</span><span>Avr</span
+              ><span>Mai</span><span>Juin</span> <span>Juil</span
+              ><span>Août</span><span>Sep</span><span>Oct</span><span>Nov</span
+              ><span>Déc</span>
+            </div>
+
+            <div class="perf-grid">
+              <div class="perf-cell">
+                <div class="lbl">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M12 6v6l4 2" /></svg
+                  >Temps de réponse moyen
+                </div>
+                <div class="val">2h 14min</div>
+                <div class="sub">-38 min vs mois dernier</div>
+              </div>
+              <div class="perf-cell">
+                <div class="lbl">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M9 11 12 14l7-7" />
+                    <path
+                      d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"
+                    /></svg
+                  >Taux de conversion
+                </div>
+                <div class="val">29,6 %</div>
+                <div class="sub">Demande → réservation</div>
+                <div class="progress"><span style="width: 30%"></span></div>
+              </div>
+            </div>
+          </section>
+
+          <div class="col-stack">
+            <section class="card" aria-labelledby="verif-h">
+              <div class="card-head">
+                <div>
+                  <div class="eyebrow">Vérifications</div>
+                  <div class="card-h" id="verif-h">En attente</div>
+                </div>
+                <span class="pill warn">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <path
+                      d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"
+                    />
+                    <path d="M12 9v4" />
+                    <path d="M12 17h.01" />
+                  </svg>
+                  3 en retard
+                </span>
+              </div>
+              <div class="ring-wrap">
+                <div class="ring" style="--p: 71; --c: var(--green-deep)">
+                  <div class="ring-val">71 %</div>
+                </div>
+                <div class="check-list">
+                  <div class="check-row">
+                    <div class="ic green">
+                      <svg class="icon" viewBox="0 0 24 24">
+                        <path d="M20 6 9 17l-5-5" />
+                      </svg>
+                    </div>
+                    <div class="t">
+                      <div class="n">Pièce d'identité</div>
+                      <div class="m">214 dossiers</div>
+                    </div>
+                    <div class="due">Fait</div>
+                  </div>
+                  <div class="check-row">
+                    <div class="ic amber">
+                      <svg class="icon" viewBox="0 0 24 24">
+                        <path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z" />
+                        <path d="M12 8v4l3 2" />
+                      </svg>
+                    </div>
+                    <div class="t">
+                      <div class="n">Justificatif de domicile</div>
+                      <div class="m">En cours · reste 38</div>
+                    </div>
+                    <div class="due">82 %</div>
+                  </div>
+                  <div class="check-row">
+                    <div class="ic rose">
+                      <svg class="icon" viewBox="0 0 24 24">
+                        <path
+                          d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"
+                        />
+                        <path d="M12 9v4" />
+                        <path d="M12 17h.01" />
+                      </svg>
+                    </div>
+                    <div class="t">
+                      <div class="n">Photos du bien</div>
+                      <div class="m">En retard · 3 dossiers</div>
+                    </div>
+                    <div class="due">Urgent</div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="card" aria-labelledby="pay-h">
+              <div class="card-head">
+                <div>
+                  <div class="eyebrow">Paiements</div>
+                  <div class="card-h" id="pay-h">Activité récente</div>
+                </div>
+                <a class="pill good" href="#">Tout voir</a>
+              </div>
+              <div class="pay-list">
+                <div class="pay-row">
+                  <img
+                    class="avatar"
+                    src="../housing-landing-page/images/avatar-grace-small.jpg"
+                    alt="Aïcha Mavoungou"
+                  />
+                  <div class="t">
+                    <div class="n">Aïcha Mavoungou</div>
+                    <div class="m">Loyer · Bacongo</div>
+                  </div>
+                  <div>
+                    <div class="amt">180 000 FCFA</div>
+                    <span class="status-tag paid"
+                      ><span class="d"></span>Payé</span
+                    >
+                  </div>
+                </div>
+                <div class="pay-row">
+                  <img
+                    class="avatar"
+                    src="../housing-landing-page/images/avatar-jean-paul-small.jpg"
+                    alt="Fabrice Nkounkou"
+                  />
+                  <div class="t">
+                    <div class="n">Fabrice Nkounkou</div>
+                    <div class="m">Caution · Ouenzé</div>
+                  </div>
+                  <div>
+                    <div class="amt">450 000 FCFA</div>
+                    <span class="status-tag pending"
+                      ><span class="d"></span>En attente</span
+                    >
+                  </div>
+                </div>
+                <div class="pay-row">
+                  <img
+                    class="avatar"
+                    src="../housing-landing-page/images/avatar-mireille-small.jpg"
+                    alt="Sarah Bikindou"
+                  />
+                  <div class="t">
+                    <div class="n">Sarah Bikindou</div>
+                    <div class="m">Loyer · Moungali</div>
+                  </div>
+                  <div>
+                    <div class="amt">125 000 FCFA</div>
+                    <span class="status-tag failed"
+                      ><span class="d"></span>Échoué</span
+                    >
+                  </div>
+                </div>
+                <div class="pay-row">
+                  <img
+                    class="avatar"
+                    src="../housing-landing-page/images/avatar-user-small.jpg"
+                    alt="Jean Tsiba"
+                  />
+                  <div class="t">
+                    <div class="n">Jean Tsiba</div>
+                    <div class="m">Loyer · Talangaï</div>
+                  </div>
+                  <div>
+                    <div class="amt">95 000 FCFA</div>
+                    <span class="status-tag paid"
+                      ><span class="d"></span>Payé</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- ============ NEIGHBORHOODS TABLE ============ -->
+        <section class="card" aria-labelledby="nb-h">
+          <div class="card-head">
+            <div>
+              <div class="eyebrow">Quartiers</div>
+              <div class="card-h" id="nb-h">Les plus demandés</div>
+            </div>
+            <span class="pill good">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M23 6l-9.5 9.5-5-5L1 18" />
+                <path d="M17 6h6v6" />
+              </svg>
+              6 quartiers actifs
+            </span>
+          </div>
+
+          <div class="table-wrap">
+            <table class="nb-table">
+              <caption class="visually-hidden">
+                Liste des quartiers de Brazzaville les plus demandés, avec
+                annonces actives, prix moyen, demande et tendance
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Quartier</th>
+                  <th scope="col">Annonces actives</th>
+                  <th scope="col">Prix moyen</th>
+                  <th scope="col">Demande</th>
+                  <th scope="col">Tendance</th>
+                  <th scope="col" style="text-align: right">Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="nb-cell">
+                      <div class="nb-swatch">
+                        <img
+                          src="../housing-landing-page/images/listing-modern-apartment.jpg"
+                          alt="Appartement moderne à Bacongo"
+                        />
+                      </div>
+                      <div>
+                        <div class="nm">Bacongo</div>
+                        <div class="ad">Brazzaville, rive gauche</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>96</td>
+                  <td>
+                    <div class="price">
+                      165 000<span class="per"> FCFA/mois</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="meter">
+                      <div class="bar"><span style="width: 92%"></span></div>
+                      <div class="pct">92 %</div>
+                    </div>
+                  </td>
+                  <td>
+                    <span class="trend up"
+                      ><svg class="icon" viewBox="0 0 24 24">
+                        <path d="M23 6l-9.5 9.5-5-5L1 18" />
+                        <path d="M17 6h6v6" /></svg
+                      >+6,4 %</span
+                    >
+                  </td>
+                  <td style="text-align: right">
+                    <button class="btn table-btn">
+                      <svg class="icon" viewBox="0 0 24 24">
+                        <path
+                          d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8Z"
+                        />
+                        <circle cx="12" cy="12" r="3" /></svg
+                      >Voir
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="nb-cell">
+                      <div class="nb-swatch">
+                        <img
+                          src="../housing-landing-page/images/listing-family-house.jpg"
+                          alt="Maison familiale à Poto-Poto"
+                        />
+                      </div>
+                      <div>
+                        <div class="nm">Poto-Poto</div>
+                        <div class="ad">Brazzaville, centre</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>78</td>
+                  <td>
+                    <div class="price">
+                      142 000<span class="per"> FCFA/mois</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="meter">
+                      <div class="bar"><span style="width: 85%"></span></div>
+                      <div class="pct">85 %</div>
+                    </div>
+                  </td>
+                  <td>
+                    <span class="trend up"
+                      ><svg class="icon" viewBox="0 0 24 24">
+                        <path d="M23 6l-9.5 9.5-5-5L1 18" />
+                        <path d="M17 6h6v6" /></svg
+                      >+3,1 %</span
+                    >
+                  </td>
+                  <td style="text-align: right">
+                    <button class="btn table-btn">
+                      <svg class="icon" viewBox="0 0 24 24">
+                        <path
+                          d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8Z"
+                        />
+                        <circle cx="12" cy="12" r="3" /></svg
+                      >Voir
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="nb-cell">
+                      <div class="nb-swatch">
+                        <img
+                          src="../housing-landing-page/images/property-terrace.jpg"
+                          alt="Terrasse élégante à Moungali"
+                        />
+                      </div>
+                      <div>
+                        <div class="nm">Moungali</div>
+                        <div class="ad">Brazzaville, centre-nord</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>64</td>
+                  <td>
+                    <div class="price">
+                      128 000<span class="per"> FCFA/mois</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="meter">
+                      <div class="bar"><span style="width: 74%"></span></div>
+                      <div class="pct">74 %</div>
+                    </div>
+                  </td>
+                  <td>
+                    <span class="trend up"
+                      ><svg class="icon" viewBox="0 0 24 24">
+                        <path d="M23 6l-9.5 9.5-5-5L1 18" />
+                        <path d="M17 6h6v6" /></svg
+                      >+1,8 %</span
+                    >
+                  </td>
+                  <td style="text-align: right">
+                    <button class="btn table-btn">
+                      <svg class="icon" viewBox="0 0 24 24">
+                        <path
+                          d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8Z"
+                        />
+                        <circle cx="12" cy="12" r="3" /></svg
+                      >Voir
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="nb-cell">
+                      <div class="nb-swatch">
+                        <img
+                          src="../housing-landing-page/images/gallery-living-thumb.jpg"
+                          alt="Salon moderne à Ouenzé"
+                        />
+                      </div>
+                      <div>
+                        <div class="nm">Ouenzé</div>
+                        <div class="ad">Brazzaville, nord</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>52</td>
+                  <td>
+                    <div class="price">
+                      98 000<span class="per"> FCFA/mois</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="meter">
+                      <div class="bar"><span style="width: 61%"></span></div>
+                      <div class="pct">61 %</div>
+                    </div>
+                  </td>
+                  <td>
+                    <span class="trend down"
+                      ><svg class="icon" viewBox="0 0 24 24">
+                        <path d="M23 18l-9.5-9.5-5 5L1 6" />
+                        <path d="M17 18h6v-6" /></svg
+                      >-2,3 %</span
+                    >
+                  </td>
+                  <td style="text-align: right">
+                    <button class="btn table-btn">
+                      <svg class="icon" viewBox="0 0 24 24">
+                        <path
+                          d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8Z"
+                        />
+                        <circle cx="12" cy="12" r="3" /></svg
+                      >Voir
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="nb-cell">
+                      <div class="nb-swatch">
+                        <img
+                          src="../housing-landing-page/images/gallery-facade-thumb.jpg"
+                          alt="Façade lumineuse à Talangaï"
+                        />
+                      </div>
+                      <div>
+                        <div class="nm">Talangaï</div>
+                        <div class="ad">Brazzaville, nord-est</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>47</td>
+                  <td>
+                    <div class="price">
+                      86 000<span class="per"> FCFA/mois</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="meter">
+                      <div class="bar"><span style="width: 55%"></span></div>
+                      <div class="pct">55 %</div>
+                    </div>
+                  </td>
+                  <td>
+                    <span class="trend up"
+                      ><svg class="icon" viewBox="0 0 24 24">
+                        <path d="M23 6l-9.5 9.5-5-5L1 18" />
+                        <path d="M17 6h6v6" /></svg
+                      >+4,7 %</span
+                    >
+                  </td>
+                  <td style="text-align: right">
+                    <button class="btn table-btn">
+                      <svg class="icon" viewBox="0 0 24 24">
+                        <path
+                          d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8Z"
+                        />
+                        <circle cx="12" cy="12" r="3" /></svg
+                      >Voir
+                    </button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="nb-cell">
+                      <div class="nb-swatch">
+                        <img
+                          src="../housing-landing-page/images/listing-studio.jpg"
+                          alt="Studio cosy à Madibou"
+                        />
+                      </div>
+                      <div>
+                        <div class="nm">Madibou</div>
+                        <div class="ad">Brazzaville, sud</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>39</td>
+                  <td>
+                    <div class="price">
+                      112 000<span class="per"> FCFA/mois</span>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="meter">
+                      <div class="bar"><span style="width: 48%"></span></div>
+                      <div class="pct">48 %</div>
+                    </div>
+                  </td>
+                  <td>
+                    <span class="trend up"
+                      ><svg class="icon" viewBox="0 0 24 24">
+                        <path d="M23 6l-9.5 9.5-5-5L1 18" />
+                        <path d="M17 6h6v6" /></svg
+                      >+2,0 %</span
+                    >
+                  </td>
+                  <td style="text-align: right">
+                    <button class="btn table-btn">
+                      <svg class="icon" viewBox="0 0 24 24">
+                        <path
+                          d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8Z"
+                        />
+                        <circle cx="12" cy="12" r="3" /></svg
+                      >Voir
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      (function () {
+        var sidebar = document.getElementById("sidebar");
+        var toggle = document.getElementById("menuToggle");
+        var close = document.getElementById("sidebarClose");
+        var scrim = document.getElementById("scrim");
+
+        function openMenu() {
+          sidebar.classList.add("open");
+          scrim.classList.add("show");
+          toggle.setAttribute("aria-expanded", "true");
+        }
+        function closeMenu() {
+          sidebar.classList.remove("open");
+          scrim.classList.remove("show");
+          toggle.setAttribute("aria-expanded", "false");
+        }
+        toggle && toggle.addEventListener("click", openMenu);
+        close && close.addEventListener("click", closeMenu);
+        scrim && scrim.addEventListener("click", closeMenu);
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") closeMenu();
+        });
+      })();
+    </script>
+  </body>
+</html>
